@@ -46,7 +46,7 @@ import {
       title: "Noratsu Web",
       description: "Landing page de servicios de desarrollo web. Diseño moderno con enfoque en conversión y experiencia de usuario.",
       tech: ["HTML", "CSS", "JavaScript"],
-      url: "https://noratsu15.github.io/Web/",
+      url: "https://noratsu15.github.io/AaronWeb/aaron_web/",
       category: "Landing",
       featured: false,
       gradient: "from-ocean-300 to-ocean-100",
